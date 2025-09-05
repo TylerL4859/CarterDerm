@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#417630">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css" />
+  <title>Carter Dermatology | Skin Health & Aesthetics</title>
+
+</head>
+<body>
+  <header class="cd-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand" aria-label="Carter Dermatology home">
+        <img class="logo" src="assets/logore.png" alt="Carter Dermatology logo" />
+        <span class="brand-text">
+          <span class="brand-line-1">Carter</span>
+          <span class="brand-line-2">Dermatology</span>
+        </span>
+      </a>
+      <nav class="cd-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+          <span class="sr-only">Toggle menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul id="nav-menu" class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="conditions.html">Conditions</a></li>
+          <li><a href="dr-carter.html">Dr. Carter</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="#" id="shop-link">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="btn btn-primary" href="contact.html">Book Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+  <!-- HERO (full-bleed background carousel) -->
+  <section class="hero-bleed" aria-label="Carter Dermatology hero">
+      <!-- background slides -->
+      <div class="hero-bg">
+        <!-- You can mix images, gifs, or a muted looped video -->
+        <div class="slide is-active">
+          <img src="assets/DERMROOM.jpg" alt="Carter Dermatology reception">
+        </div>
+        <div class="slide">
+          <img src="assets/logore.png" alt="Dermatology exam room">
+        </div>
+        <div class="slide">
+          <!-- example video; replace or remove if not needed -->
+          <img src="assets/Mountains.jpg" alt="Mountains" />
+        </div>
+      </div>
+
+      <!-- darkening overlay for text legibility -->
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <!-- your existing headline / copy / CTA -->
+      <div class="hero-content container">
+        <h1 class="display fade-in-scroll">Healthy skin, confident you.</h1>
+        <p class="fade-in-scroll">Comprehensive dermatology for every stage of life—from acne and eczema to
+          skin cancer checks and cosmetic care.</p>
+        <a class="btn btn-primary fade-in-scroll" href="dr-carter.html">Meet Dr. Carter</a>
+        <p class="hero-sub fade-in-scroll">Board Eligible • Medical • Surgical</p>
+      </div>
+    </section>
+
+    <!-- Announcements horizontal text carousel -->
+  <div class="announcements-section fade-in-scroll" style="margin: 2.2rem 0 1.2rem 0;">
+      <h3 style="margin-bottom: 1rem; text-align:center; letter-spacing:0.04em; color:#615004;">Announcements</h3>
+      <div class="announcements-carousel" style="display:flex; overflow-x:auto; gap:2rem; padding: 1rem 0; background:#dac280; border-radius: 14px; border:1px solid #e7ebe7; justify-content:center; align-items:center;">
+        <div class="announcement-item" style="min-width:260px; font-size:1.15rem; font-weight:600; color:#4a5350; text-align:center;">Now offering same-day appointments!</div>
+        <div class="announcement-item" style="min-width:260px; font-size:1.15rem; font-weight:600; color:#4a5350; text-align:center;">Superficial Radiation Therapy coming Summer 2026</div>
+        <div class="announcement-item" style="min-width:260px; font-size:1.15rem; font-weight:600; color:#4a5350; text-align:center;">Check out our new patient portal</div>
+      </div>
+      <div class="marquee-wrap" style="overflow:hidden; margin-top:1.2rem; background:#dac280; border-radius:10px; border:1px solid #e7ebe7;">
+        <div class="marquee-text" style="white-space:nowrap; display:inline-block; padding:0.7rem 0; font-size:1.12rem; color:#4a5350; font-weight:600; animation:marquee-left 18s linear infinite; min-width:100%;">
+          Welcome to Carter Dermatology! &nbsp;|&nbsp; Accepting new patients &nbsp;|&nbsp; Most insurances accepted &nbsp;|&nbsp; Call (580) 576-DERM for appointments &nbsp;|&nbsp; Superficial Radiation Therapy coming Summer 2026
+        </div>
+      </div>
+    </div>
+    <!-- Doctor spotlight -->
+  <section class="section alt fade-in-scroll">
+      <div class="container split">
+        <div>
+          <h2 class="display fade-in-scroll">Meet Dr. Westley Carter, D.O.</h2>
+          <p class="fade-in-scroll">Dr. Carter provides patient-centered care across medical, surgical, and cosmetic dermatology. His philosophy is to educate first, treat second—so you feel confident in every decision.</p>
+          <ul class="checklist fade-in-scroll">
+            <li>Board-Eligible dermatologist</li>
+            <li>Experienced in complex medical dermatology</li>
+            <li>Committed to High-Quality Dermatology Care</li>
+          </ul>
+          <a class="btn btn-ghost fade-in-scroll" href="dr-carter.html">Read full bio</a>
+        </div>
+        <div class="fade-in-scroll">
+          <img src="assets/DABOSS.jpg" alt="Portrait placeholder for Dr. Carter" class="dr-carter-img" />
+  <style>
+    .dr-carter-img {
+      border-radius: 50%;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+      width: 340px;
+      height: 340px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+      border: 3px solid #e7ebe7;
+      background: #fff;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services preview -->
+    <section class="section">
+      <div class="container fade-in-scroll">
+        <header class="section-head">
+          <h2 class="display fade-in-scroll">Care we provide</h2>
+          <p class="fade-in-scroll">Evidence-based treatments tailored to you.</p>
+        </header>
+        <div class="cards-4 fade-in-scroll">
+          <article class="card fade-in-scroll">
+            <h3 class="fade-in-scroll">Photodynamic Therapy</h3>
+            <p class="fade-in-scroll">Non-invasive treatment using a special light and photosensitizing agent to target abnormal skin cells, precancers, and severe acne.</p>
+            <a class="link fade-in-scroll" href="services.html#photodynamic">Learn more</a>
+          </article>
+          <article class="card fade-in-scroll">
+            <img src="assets/doc.jpg" alt="MOHS Micrographic Surgery" class="fade-in-scroll" />
+            <h1 class="fade-in-scroll"> COMING EARLY 2026!!</h1>
+            <h3 class="fade-in-scroll">MOHS Micrographic Surgery</h3>
+            <p class="fade-in-scroll">The most advanced technique for removing skin cancer, maximizing cure rates while preserving healthy tissue.</p>
+            <a class="link fade-in-scroll" href="services.html#mohs">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="announcement-section fade-in-scroll" style="background: #f9f7e7; border: 2px solid #e7ebe7; border-radius: 18px; margin: 2rem auto 1.5rem auto; max-width: 700px; text-align: center; box-shadow: 0 2px 16px rgba(0,0,0,0.06); padding: 1.2rem 1.5rem;">
+      <h2 class="fade-in-scroll" style="color: #417630; font-size: 1.5rem; margin-bottom: 0.5rem;">Superficial Radiation Therapy</h2>
+      <p class="fade-in-scroll" style="font-size: 1.18rem; color: #6b7570; font-weight: 600;">Coming Summer 2026</p>
+    </section>
+
+
+  </main>
+  <footer class="cd-footer">
+  <!-- Modal for shop confirmation -->
+  <div id="shop-modal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100vw; height:100vh; background:rgba(0,0,0,0.32); align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:18px; max-width:340px; margin:auto; padding:2.2rem 1.5rem; box-shadow:0 8px 32px rgba(0,0,0,0.18); text-align:center;">
+      <h3 style="margin-bottom:1.2rem; color:#615004;">Check out Arbonne Skin Products?</h3>
+      <div style="display:flex; gap:1.2rem; justify-content:center;">
+        <button id="shop-yes" style="background:#dac280; color:#4a5350; border:none; border-radius:12px; padding:0.7rem 1.5rem; font-weight:700; cursor:pointer;">Yes</button>
+        <button id="shop-no" style="background:#e7ebe7; color:#4a5350; border:none; border-radius:12px; padding:0.7rem 1.5rem; font-weight:700; cursor:pointer;">No</button>
+      </div>
+    </div>
+  </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">CD</div>
+        <p>Modern medical, surgical, and cosmetic dermatology with a patient-first approach.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="conditions.html">Conditions</a></li>
+          <li><a href="dr-carter.html">Dr. Carter</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="#" id="shop-link-footer">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><strong>Address:</strong> 702 NW Sheridan Rd, Lawton, OK 73505</li>
+          <li><strong>Phone:</strong> <a href="tel:+15805763376">(580) 576-DERM (3376)</a></li>
+          <li><strong>Fax:</strong> (580) 576-3375</li>
+          <li><strong>Email:</strong> <a href="mailto:CarterDermatology@gmail.com">CarterDermatology@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon–Thu: 8:30am – 5:00pm</li>
+          <li>Fri: 8:30am – 1:00pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© 2025 Carter Dermatology. All rights reserved.</small>
+      <div class="legal-links">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var shopLink = document.getElementById('shop-link');
+      var modal = document.getElementById('shop-modal');
+      var yesBtn = document.getElementById('shop-yes');
+      var noBtn = document.getElementById('shop-no');
+      if (shopLink && modal && yesBtn && noBtn) {
+        shopLink.addEventListener('click', function(e) {
+          e.preventDefault();
+          modal.style.display = 'flex';
+        });
+        yesBtn.addEventListener('click', function() {
+          window.open('https://www.arbonne.com/us/en/arb/featuredpromotions/shop-all/skincare/c/skincare', '_blank');
+          modal.style.display = 'none';
+        });
+        noBtn.addEventListener('click', function() {
+          modal.style.display = 'none';
+        });
+        // Optional: close modal on outside click
+        modal.addEventListener('click', function(e) {
+          if (e.target === modal) modal.style.display = 'none';
+        });
+      }
+    });
+  </script>
+  </body>
+</html>
